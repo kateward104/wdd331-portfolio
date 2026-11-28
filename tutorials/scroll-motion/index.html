@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scroll-Driven Animations</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <script src="js/theme-preference.js"></script>
+</head>
+
+
+<body>
+    <nav>
+        <p><b>WDD 331R Advanced CSS</b></p>
+        <ul>
+            <li>
+                <a href="../../index.html">
+                    Home
+                </a>
+            </li>
+            <li>
+                <a href="https://byui-cse.github.io/wdd331r-course/index.html">
+                    Additional Resources
+                </a>
+            </li>
+            <li>
+                <details class="theme-menu">
+                    <summary class="theme-control">
+                        <span class="visually-hidden">Color scheme</span>
+                    </summary>
+                    <div class="theme-extra" role="group" aria-label="Choose color scheme">
+                        <label class="theme-control theme-pick" data-theme-pick="light">
+                            <input name="theme-preference" type="radio" value="light">
+                            <span aria-hidden="true">&#9788;&#65039;</span>
+                            <span class="visually-hidden">Light</span>
+                        </label>
+                        <label class="theme-control theme-pick" data-theme-pick="system">
+                            <input name="theme-preference" type="radio" value="system" checked>
+                            <span aria-hidden="true">&#9881;&#65039;</span>
+                            <span class="visually-hidden">System default</span>
+                        </label>
+                        <label class="theme-control theme-pick" data-theme-pick="dark">
+                            <input name="theme-preference" type="radio" value="dark">
+                            <span aria-hidden="true">&#127766;</span>
+                            <span class="visually-hidden">Dark</span>
+                        </label>
+                    </div>
+                </details>
+            </li>
+        </ul>
+    </nav>
+    <header class="page-header">
+        <h1>Scroll-Driven Animations</h1>
+        <p>Learn about how motion plays an important part in design and how you can control it.</p>
+    </header>
+
+
+    <main>
+        <p>For a live demo of how these all work, please go to my <a href="../../unit-6/motion/index.html">Meaningful
+                Motion</a>
+        </p>
+        <section class="card-group">
+            <div class="cards">
+                <article class="card">
+                    <h3>animation-timeline</h3>
+                    <p>Usually CSS animations respond to <strong>time.</strong>
+                        <br><br> animation-timeline changes what controls the animation. Instead of time, you can make
+                        the animation respond to scrolling. ex:
+                        <br><br>animation-timeline: scroll();
+                        <br><br>animation-timeline: view();
+                        <br><br><br>Previously, to make something animate while scrolling, JavaScript might:
+                        <br><br>1. Listen for the scroll event.
+                        <br>2. Calculate how far the user has scrolled.
+                        <br>3. Change an element's CSS based on that amount.
+                    </p>
+                </article>
+                <article class="card">
+                    <h3>scroll()</h3>
+                    <p><strong>How far has the page scrolled?</strong><br><br>It measures the scrolling progress of a
+                        scroll container.
+                        <br><br>Example: A progress bar that fills as you scroll down an entire page.
+                    </p>
+                </article>
+                <article class="card">
+                    <h3>view()</h3>
+                    <p><strong>Where is this particular element on the page?</strong>
+                        <br><br>It measures an element's movement through the viewport as it enters and exits.
+                        <br><br>Example: A card that fades in as you scroll down to it.
+                    </p>
+                </article>
+                <article class="card">
+                    <h3>animation-range</h3>
+                    <p><strong>lets you choose when during the scrolling journey the animation should happen</strong>
+                        <br><br>animation-range limits which part of the scroll timeline the animation uses. This is
+                        especially useful for entrance effects because we can make the animation finish while the
+                        element is entering instead of continuing for its entire time on screen.
+                    </p>
+                    <ul>
+                        <li>entry: While the element is entering the viewport</li>
+                        <li>exit: While the element is leaving</li>
+                        <li>cover: Throughout the entire time the element is visible</li>
+                        <li>contain: While the entire element fits inside the viewport</li>
+                    </ul>
+                </article>
+                <article class="card">
+                    <h3>prefers-reduced-motion: no-preference vs. reduce</h3>
+                    <p>no-preference = the user hasn't requested reduced motion, so animations can be enabled.
+                        <br><br>reduce = the user has requested reduced motion, so we should minimize or remove
+                        motion.<br><br>Rather than hiding an element and hoping the animation makes it visible, we make
+                        it visible by default and only apply the animation when the user hasn't requested reduced
+                        motion. This also provides a fallback for browsers that don't support scroll-driven animations.
+                    </p>
+                </article>
+            </div>
+        </section>
+        <p><strong>Takeaway Properties</strong><br>
+        <ul>
+            <li>animation-timeline = allows you to make an animation based on scrolling or viewing on the page instead
+                of time.</li>
+            <li>scroll() = the scrollbar/page is the measurement.</li>
+            <li>view() = the individual element is the measurement.</li>
+            <li>animation-range = chooses when an item will be animated in relation to when it show up on the page.</li>
+            <li>prefers-reduced-motion: no-preference = allows you add motion as an extra and account for systems that
+                might not have motion abilities, creating fallbacks.</li>
+        </ul>
+        </p>
+    </main>
+
+    <footer class="page-footer">
+        <p>Click <a
+                href="https://byui-cse.github.io/wdd331r-course/unit/6/learn/choose/scroll-driven-animations.html">here</a>
+            for
+            more information about scroll-driven animation.</p>
+    </footer>
+</body>
+
+</html>
