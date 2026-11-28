@@ -18,7 +18,8 @@ every push to main.
 - [Layered Components](unit-2/layered-components/index.html)
 - [Visual Effect](unit-3/visual-effects/index.html)
 - [Editorial Layout](unit-4/grid-layouts/editorial.html)
-- [Card Layout](unit-4/grid-layouts/cards.css)
+- [Card Layout](unit-4/grid-layouts/cards.html)
+- [Meaningful Motion](unit-6/motion/index.html)
 - [Resume](resume/index.html)
 - [Contact](contact/contact.html)
 
@@ -32,7 +33,7 @@ every push to main.
 - [Aspect Ratio and Object Fit](tutorials/aspect-ratio-and-object-fit/index.html)
 - [Modular Scale Tokens](tutorials/modular-scale-tokens/index.html)
 - [Form Control Styling](tutorials/form/index.html)
-
+- [Scroll-Driven Animation](tutorials/scroll-motion/index.html)
 
 ## Type System
 
