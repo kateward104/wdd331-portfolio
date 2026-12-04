@@ -34,6 +34,7 @@ every push to main.
 - [Modular Scale Tokens](tutorials/modular-scale-tokens/index.html)
 - [Form Control Styling](tutorials/form/index.html)
 - [Scroll-Driven Animation](tutorials/scroll-motion/index.html)
+- [SVG Styles](unit-6/styling-svg/index.html)
 
 ## Type System
 

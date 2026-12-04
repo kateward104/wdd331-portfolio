@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Styling SVG</title>
+    <link rel="stylesheet" href="../../css/main.css">
+    <script src="js/theme-preference.js"></script>
+    <link rel="stylesheet" href="styling-svg.css">
+</head>
+
+
+<body>
+    <nav>
+        <p><a href="../../../index.html"><b>WDD 331R Advanced CSS</b></a></p>
+        <ul>
+            <li>
+                <a href="../../../contact/contact.html">Contact</a>
+            </li>
+            <li>
+                <a href="../../../resume/resume.html">Resume</a>
+            </li>
+            <li>
+                <a href="https://byui-cse.github.io/wdd331r-course/index.html">
+                    Additional Resources
+                </a>
+            </li>
+            <li>
+                <details class="theme-menu">
+                    <summary class="theme-control">
+                        <span class="visually-hidden">Color scheme</span>
+                    </summary>
+                    <div class="theme-extra" role="group" aria-label="Choose color scheme">
+                        <label class="theme-control theme-pick" data-theme-pick="light">
+                            <input name="theme-preference" type="radio" value="light">
+                            <span aria-hidden="true">&#9788;&#65039;</span>
+                            <span class="visually-hidden">Light</span>
+                        </label>
+                        <label class="theme-control theme-pick" data-theme-pick="system">
+                            <input name="theme-preference" type="radio" value="system" checked>
+                            <span aria-hidden="true">&#9881;&#65039;</span>
+                            <span class="visually-hidden">System default</span>
+                        </label>
+                        <label class="theme-control theme-pick" data-theme-pick="dark">
+                            <input name="theme-preference" type="radio" value="dark">
+                            <span aria-hidden="true">&#127766;</span>
+                            <span class="visually-hidden">Dark</span>
+                        </label>
+                    </div>
+                </details>
+            </li>
+        </ul>
+    </nav>
+    <header class="page-header">
+        <h1>Styling SVG</h1>
+        <p>Learn about how to style SVG elements and apply various visual effects.</p>
+    </header>
+
+
+    <main>
+        <section class="card-group">
+            <div class="demo-card">
+                <h3>Styling SVG Demo</h3>
+                <button class="sparkles-button">
+                    <svg xmlns=" http://www.w3.org/2000/svg" width="170" height="170" viewBox="0 0 24 24" fill="none"
+                        stroke="red" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="sparkles">
+                        <path
+                            d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+                        <path d="M20 2v4" />
+                        <path d="M22 4h-4" />
+                        <circle cx="4" cy="20" r="2" />
+                    </svg>
+                </button>
+                <div class="code">
+                    <p>Presentation Attributes<br><code>&lt;svg fill="none"
+                        stroke="red"&gt;</code><br><br>
+                        CSS Rule<br>
+                        <code>color: blue;</code>
+                        <br><br>Inline Style<br><code>&lt;svg style="stroke: green;"&gt;</code>
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section class="card-group">
+            <div class="cards">
+                <article class="card">
+                    <div class="card-tag">highest priority</div>
+                    <h3>!important</h3>
+                    <p>While this isn't a specific SVG style feature, we know that !important declarations have the
+                        highest specificity and will override other style declarations.</p>
+                </article>
+                <article class="card">
+                    <div class="card-tag">2nd highest priority</div>
+                    <h3>Inline Styles</h3>
+                    <p> An inline <code>style</code> attribute on an SVG element overrides both presentation attributes
+                        and external CSS rules, just as it does on HTML elements.<br><br>style="fill:
+                        green;"<br><br><code>&lt;circle cx="12" cy="12" r="10" fill="red" style="fill: green;"&gt;&lt;/circle&gt;</code>
+                    </p>
+                </article>
+                <article class="card">
+                    <div class="card-tag">3rd highest priority</div>
+                    <h3>CSS rule</h3>
+                    <p> CSS class selectors, element selectors, and ID selectors applied to SVG elements follow normal
+                        CSS specificity rules. They override presentation attributes because any authored CSS
+                        declaration sits above presentation attributes in the cascade, but they lose to inline styles.
+                        <br><br>.icon { fill: blue; }<br><br>example:<br>circle {
+                        <br>fill: blue;
+                        <br>}
+                        <br><br>.icon-accent {
+                        <br>fill: var(--color-accent);
+                        <br>}
+                    </p>
+                </article>
+                <article class="card">
+                    <div class="card-tag">lowest priority</div>
+                    <h3>Presentation Attributes</h3>
+                    <p>Presentation attributes are SVG-specific attributes written directly on elements: fill="red",
+                        stroke="black", stroke-width="2". They behave like a zero-specificity CSS declaration. Any CSS
+                        rule, even a bare element selector, overrides them. <br><br>fill="red"<br><br>example:
+                        <code>&lt;circle cx="50" cy="50" r="40" fill="red"&gt;</code>
+                    </p>
+                </article>
+                <article class="card">
+                    <h3>SVG Inheritance</h3>
+                    <p><br>Can be inherited:</p>
+                    <ul>
+                        <li>color (the source of currentColor)</li>
+                        <li>font-family, font-size, font-weight (for SVG text elements)</li>
+                        <li>visibility</li>
+                        <li>cursor</li>
+                        <li>SVG-specific inheritable properties: fill, stroke, stroke-width, stroke-linecap,
+                            stroke-linejoin, opacity</li>
+                    </ul>
+                    <p><br>Cannot be inherited:</p>
+                    <ul>
+                        <li>width and height</li>
+                        <li>margin and padding</li>
+                        <li>border and background</li>
+                    </ul>
+                </article>
+                <article class="card">
+                    <h3>currentColor</h3>
+                    <p>This allows an SVG to inherit the color value of a parent element, even if the SVG is setting
+                        stroke not color.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="page-footer">
+        <p>Click <a
+                href="https://byui-cse.github.io/wdd331r-course/unit/6/learn/choose/styling-svg-with-css.html">here</a>
+            for
+            more information about svg styles.</p>
+    </footer>
+</body>
+
+</html>

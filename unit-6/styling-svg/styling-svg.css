@@ -1,0 +1,44 @@
+li:not(nav li) {
+    list-style-type: disc;
+}
+
+h3,
+svg {
+    align-content: center;
+}
+
+main {
+    margin-block-start: calc(var(--spacing-lg) * 3);
+}
+
+.demo-card {
+    display: flex;
+    justify-content: center;
+    gap: calc(var(--spacing-lg) * 2);
+}
+
+button {
+    all: revert;
+}
+
+/* Current Color */
+
+.sparkles-button {
+    color: orange;
+    transition: color 300ms ease;
+
+    &:hover {
+        color: yellow;
+    }
+}
+
+.sparkles {
+    stroke: currentColor;
+}
+
+
+/* CSS rule beats presentation attributes. Inline styles beats CSS rules. */
+/*
+.sparkles {
+    stroke: blue;
+}*/
