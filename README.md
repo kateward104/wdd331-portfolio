@@ -36,6 +36,11 @@ every push to main.
 - [Scroll-Driven Animation](tutorials/scroll-motion/index.html)
 - [SVG Styles](unit-6/styling-svg/index.html)
 
+
+## Icons
+This site uses icons on the home page to add more flair and to replace text on assignment and tutorial links.
+
+
 ## Type System
 
 This site uses the Minor Third scale, with a 1.2 ratio to multiply larger fonts to the base. 
