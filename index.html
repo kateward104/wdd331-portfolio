@@ -10,18 +10,85 @@
 </head>
 
 <body>
+    <svg xmlns="http://www.w3.org/2000/svg" style="display: none;" aria-hidden="true">
+
+        <!-- House Icon -->
+        <symbol id="icon-house" viewBox="0 0 24 24">
+            <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+            <path
+                d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+        </symbol>
+
+        <!-- Email Icon-->
+        <symbol id="icon-mail" viewBox="0 0 24 24">
+            <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+        </symbol>
+
+        <!-- Paper Icon -->
+        <symbol id="icon-paper" viewBox="0 0 24 24">
+            <path
+                d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+            <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+            <path d="M10 9H8" />
+            <path d="M16 13H8" />
+            <path d="M16 17H8" />
+        </symbol>
+
+        <!-- Paperclip Icon -->
+        <symbol id="icon-paperclip" viewBox="0 0 24 24">
+            <path
+                d="m16 6-8.414 8.586a2 2 0 0 0 2.829 2.829l8.414-8.586a4 4 0 1 0-5.657-5.657l-8.379 8.551a6 6 0 1 0 8.485 8.485l8.379-8.551" />
+        </symbol>
+
+        <!-- Outside Link Icon-->
+        <symbol id="icon-outside-link" viewBox="0 0 24 24">
+            <path d="M15 3h6v6" />
+            <path d="M10 14 21 3" />
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+        </symbol>
+
+        <!-- Video Icon -->
+        <symbol id="icon-video" viewBox="0 0 24 24">
+            <path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5" />
+            <rect x="2" y="6" width="14" height="12" rx="2" />
+        </symbol>
+
+    </svg>
     <nav>
-        <p><a href="index.html"><b>WDD 331R Advanced CSS</b></a></p>
+        <p>
+            <a class="home-link" href="index.html">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" width="24" height="24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <use href="#icon-house"></use>
+                </svg><strong>WDD 331R Advanced CSS</strong>
+            </a>
+        </p>
+
         <ul>
             <li>
-                <a href="contact/contact.html">Contact</a>
+                <a class="email-link" href="contact/contact.html">
+                    <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <use href="#icon-mail"></use>
+                    </svg>Contact</a>
             </li>
             <li>
-                <a href="resume/resume.html">Resume</a>
+                <a class="resume-link" href="resume/resume.html">
+                    <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <use href="#icon-paper"></use>
+                    </svg>Resume</a>
             </li>
             <li>
-                <a href="https://byui-cse.github.io/wdd331r-course/index.html">
-                    Additional Resources
+                <a class="additional-resources-link" href="https://byui-cse.github.io/wdd331r-course/index.html">
+                    <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <use href="#icon-paperclip"></use>
+                    </svg>Additional Resources
                 </a>
             </li>
             <li>
@@ -60,56 +127,98 @@
             <div class="cards">
                 <div class="card">
                     <h4>Custom Properties and Nesting</h4>
-                    <a href="unit-1/custom-properties/index.html">
-                        Page Link
+                    <a class="assignment-link" href="unit-1/custom-properties/index.html"
+                        aria-label="Open Custom Properties and Nesting assignment">
+                        <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <use href="#icon-outside-link"></use>
+                        </svg>
                     </a>
                 </div>
                 <div class="card">
                     <h4>Layered Components</h4>
-                    <a href="unit-2/layered-components/index.html">
-                        Page Link
+                    <a class="assignment-link" href="unit-2/layered-components/index.html"
+                        aria-label="Open Layered Components">
+                        <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <use href="#icon-outside-link"></use>
+                        </svg>
                     </a>
                 </div>
                 <div class="card">
                     <h4>Visual Effects</h4>
-                    <a href="unit-3/visual-effects/index.html">
-                        Page Link
+                    <a class="assignment-link" href="unit-3/visual-effects/index.html" aria-label="Open Visual Effects">
+                        <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <use href="#icon-outside-link"></use>
+                        </svg>
                     </a>
                 </div>
                 <div class="card">
                     <h4>Editorial Grid (Layout)</h4>
-                    <a href="unit-4/grid-layouts/editorial.html">
-                        Page Link
+                    <a class="assignment-link" href="unit-4/grid-layouts/editorial.html"
+                        aria-label="Open Editorial Grid Layout">
+                        <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <use href="#icon-outside-link"></use>
+                        </svg>
                     </a>
                 </div>
                 <div class="card">
                     <h4>Cards (Layout)</h4>
-                    <a href="unit-4/grid-layouts/cards.html">
-                        Page Link
+                    <a class="assignment-link" href="unit-4/grid-layouts/cards.html" aria-label="Open Cards Layout">
+                        <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <use href="#icon-outside-link"></use>
+                        </svg>
                     </a>
                 </div>
                 <div class="card">
                     <h4>Container Demo</h4>
-                    <a href="unit-4/advanced/container-demo.html">
-                        Page Link
+                    <a class="assignment-link" href="unit-4/advanced/container-demo.html"
+                        aria-label="Open Container Demo">
+                        <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <use href="#icon-outside-link"></use>
+                        </svg>
                     </a>
                 </div>
                 <div class="card">
                     <h4>Sticky Demo</h4>
-                    <a href="unit-4/advanced/sticky-demo.html">
-                        Page Link
+                    <a class="assignment-link" href="unit-4/advanced/sticky-demo.html" aria-label="Open Sticky Demo">
+                        <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <use href="#icon-outside-link"></use>
+                        </svg>
                     </a>
                 </div>
                 <div class="card">
                     <h4>Meaningful Motion and Scroll</h4>
-                    <a href="unit-6/motion/index.html">
-                        Page Link
+                    <a class="assignment-link" href="unit-6/motion/index.html"
+                        aria-label="Open Meaningful Motion and Scroll">
+                        <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <use href="#icon-outside-link"></use>
+                        </svg>
                     </a>
                 </div>
                 <div class="card">
                     <h4>BYU-Idaho Website Re-Create</h4>
-                    <a href="unit-7/reimagined-home/index.html">
-                        Page Link
+                    <a class="assignment-link" href="unit-7/reimagined-home/index.html"
+                        aria-label="Open BYU-Idaho Website Re-Create">
+                        <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <use href="#icon-outside-link"></use>
+                        </svg>
                     </a>
                 </div>
             </div>
@@ -119,47 +228,107 @@
             <ol>
                 <li>
                     <a href="tutorials/marker-backdrop-selectors/index.html">Marker, Backdrop, and Selection
-                        Tutorial Page with Info</a><button><a
-                            href="https://drive.google.com/file/d/1yWMQNm7lFEt0KV_tevi8Hr5O6fiK3YXN/view?usp=sharing">Video</a></button>
+                        Tutorial Page with Info</a><a
+                        href="https://drive.google.com/file/d/1yWMQNm7lFEt0KV_tevi8Hr5O6fiK3YXN/view?usp=sharing"
+                        aria-label="Watch Marker, Backdrop, and Selection Tutorial Video" class="video-link">
+                        <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <use href="#icon-video"></use>
+                        </svg></a>
                 </li>
                 <li>
-                    <a href="tutorials/lightning-css/index.html">Lightning CSS Tutorial</a><button><a
-                            href="https://drive.google.com/file/d/1xAWG0f0pUzM1p-AJL8QZEonz5OJ0-K2o/view?usp=drive_link">Video</a></button>
+                    <a href="tutorials/lightning-css/index.html">Lightning CSS Tutorial</a><a
+                        href="https://drive.google.com/file/d/1xAWG0f0pUzM1p-AJL8QZEonz5OJ0-K2o/view?usp=drive_link"
+                        aria-label="Watch Lightning CSS Tutorial Video" class="video-link">
+                        <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <use href="#icon-video"></use>
+                        </svg></a>
                 </li>
                 <li>
                     <a href="tutorials/print-and-forced-colors/index.html">Print and Forced Colors
-                        Tutorial</a><button><a
-                            href="https://drive.google.com/file/d/1qAdMZbkg9cdiUEoANVYUXkDdQAt3QEga/view?usp=sharing">Video</a></button>
+                        Tutorial</a><a
+                        href="https://drive.google.com/file/d/1qAdMZbkg9cdiUEoANVYUXkDdQAt3QEga/view?usp=sharing"
+                        aria-label="Watch Print and Forced Colors Tutorial Video" class="video-link">
+                        <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <use href="#icon-video"></use>
+                        </svg></a>
                 </li>
                 <li>
                     <a href="tutorials/clip-path-and-mask-image/index.html">Clip-Path and Mask-Image
-                        Tutorial</a><button><a
-                            href="https://drive.google.com/file/d/1JNi6SUNM85sqfpKm70o65SkhcK-IHpGo/view?usp=sharing">Video</a></button>
+                        Tutorial</a><a
+                        href="https://drive.google.com/file/d/1JNi6SUNM85sqfpKm70o65SkhcK-IHpGo/view?usp=sharing"
+                        aria-label="Watch Clip-Path and Mask-Image Tutorial Video" class="video-link">
+                        <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <use href="#icon-video"></use>
+                        </svg></a>
                 </li>
                 <li>
                     <a href="tutorials/aspect-ratio-and-object-fit/index.html">Aspect-Ratio and Object-Fit
-                        Tutorial</a><button><a
-                            href="https://drive.google.com/file/d/1oIhY7oCeR3BCQ-0UUu_Km4d4LoTtvz6H/view?usp=sharing">Video</a></button>
+                        Tutorial</a><a
+                        href="https://drive.google.com/file/d/1oIhY7oCeR3BCQ-0UUu_Km4d4LoTtvz6H/view?usp=sharing"
+                        aria-label="Watch Aspect-Ratio and Object-Fit Tutorial Video" class="video-link">
+                        <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <use href="#icon-video"></use>
+                        </svg></a>
                 </li>
                 <li>
-                    <a href="tutorials/scroll-snap-carousel/index.html">Scroll-Snap Carousel Tutorial</a><button><a
-                            href="https://drive.google.com/file/d/1omHMO7e1oAY_gUhrvDrVqiY_c5vWSh2Y/view?usp=sharing">Video</a></button>
+                    <a href="tutorials/scroll-snap-carousel/index.html">Scroll-Snap Carousel Tutorial</a><a
+                        href="https://drive.google.com/file/d/1omHMO7e1oAY_gUhrvDrVqiY_c5vWSh2Y/view?usp=sharing"
+                        aria-label="Watch Scroll-Snap Carousel Tutorial Video" class="video-link">
+                        <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <use href="#icon-video"></use>
+                        </svg></a>
                 </li>
                 <li>
-                    <a href="tutorials/modular-scale-tokens/index.html">Modular Scale Tokens Tutorial</a><button><a
-                            href="https://drive.google.com/file/d/1YcZ0sgvkTMZTAwc2uBt4hjTrSUEfcfvn/view?usp=sharing">Video</a></button>
+                    <a href="tutorials/modular-scale-tokens/index.html">Modular Scale Tokens Tutorial</a><a
+                        href="https://drive.google.com/file/d/1YcZ0sgvkTMZTAwc2uBt4hjTrSUEfcfvn/view?usp=sharing"
+                        aria-label="Watch Modular Scale Tokens Tutorial Video" class="video-link">
+                        <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <use href="#icon-video"></use>
+                        </svg></a>
                 </li>
                 <li>
-                    <a href="tutorials/form/index.html">Form Control Styling</a><button><a
-                            href="https://drive.google.com/file/d/1G6ETc2J7szZC8uO27XQE6rTcZyRbXoFt/view?usp=sharing">Video</a></button>
+                    <a href="tutorials/form/index.html">Form Control Styling</a><a
+                        href="https://drive.google.com/file/d/1G6ETc2J7szZC8uO27XQE6rTcZyRbXoFt/view?usp=sharing"
+                        aria-label="Watch Form Control Styling Tutorial Video" class="video-link">
+                        <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24"
+                            viewBox="0 0 24 24" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <use href="#icon-video"></use>
+                        </svg></a>
                 </li>
                 <li>
-                    <a href="tutorials/scroll-motion/index.html">Scroll-Driven Animations</a><button><a
-                            href="https://drive.google.com/file/d/1usZea2wQ9DNYr4xWW34_K0tjURJZ4xIw/view?usp=sharing">Video</a></button>
+                    <a href="tutorials/scroll-motion/index.html">Scroll-Driven Animations</a><a
+                        href="https://drive.google.com/file/d/1usZea2wQ9DNYr4xWW34_K0tjURJZ4xIw/view?usp=sharing"
+                        aria-label="Watch Scroll-Driven Animations Tutorial Video" class="video-link">
+                        <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <use href="#icon-video"></use>
+                        </svg></a>
                 </li>
                 <li>
-                    <a href="unit-6/styling-svg/index.html">Styling SVG with CSS</a><button><a
-                            href="https://drive.google.com/file/d/10rw8ftGFcrM1YATTVaskgcV9zeblss8m/view?usp=sharing">Video</a></button>
+                    <a href="unit-6/styling-svg/index.html">Styling SVG with CSS</a><a
+                        href="https://drive.google.com/file/d/10rw8ftGFcrM1YATTVaskgcV9zeblss8m/view?usp=sharing"
+                        aria-label="Watch Styling SVG with CSS Tutorial Video" class="video-link">
+                        <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <use href="#icon-video"></use>
+                        </svg></a>
                 </li>
             </ol>
         </section>

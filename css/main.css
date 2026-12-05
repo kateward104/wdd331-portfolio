@@ -14,5 +14,6 @@
 @import url('components/cards.css') layer(components);
 @import url('components/buttons.css') layer(components);
 @import url('components/effects.css') layer(components);
+@import url('components/icons.css') layer(components);
 
 @import url('utilities/utilities.css') layer(utilities);
