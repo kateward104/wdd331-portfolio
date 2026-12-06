@@ -38,6 +38,7 @@ every push to main.
 
 
 ## Icons
+
 This site uses icons on the home page to add more flair and to replace text on assignment and tutorial links.
 
 
