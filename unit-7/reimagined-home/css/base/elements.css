@@ -1,0 +1,85 @@
+body {
+    font-family: var(--font-family-body);
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    line-height: 1.6;
+    padding: var(--spacing-lg);
+}
+
+header {
+    text-align: center;
+    align-content: center;
+}
+
+main {
+    flex: 1;
+    max-width: 64rem;
+    width: 100%;
+    margin-block: var(--spacing-lg);
+    margin-inline: auto;
+    padding-inline: var(--spacing-md, 1rem);
+
+    section {
+        margin-bottom: var(--spacing-xl, 3rem);
+    }
+}
+
+h1 {
+    color: var(--color-text-headers);
+    font-family: var(--font-family-heading);
+    font-weight: 900;
+    font-size: var(--font-size-display);
+}
+
+h2,
+h3 {
+    color: var(--color-text-headers);
+    font-family: var(--font-family-heading);
+    font-weight: 700;
+    font-size: var(--font-size-heading-lg);
+}
+
+
+h4,
+h5,
+h6 {
+    color: var(--color-text-headers);
+    font-family: var(--font-family-heading);
+    font-weight: 500;
+    font-size: var(--font-size-heading-sm);
+    /*padding-block: clamp(var(--spacing-xs), 2vw, var(--spacing-sm));*/
+}
+
+p,
+li {
+    color: var(--color-text);
+    font-family: var(--font-family-body);
+    /*padding-block: clamp(var(--spacing-xs), 2vw, var(--spacing-sm));*/
+    font-size: var(--font-size-body);
+}
+
+section {
+    margin-block: clamp(var(--spacing-lg), 2vw, var(--spacing-xl));
+}
+
+a:not(nav a) {
+    color: var(--color-link);
+
+    &:hover {
+        color: var(--color-link-hover);
+    }
+}
+
+img {
+    width: 100%;
+    height: auto;
+}
+
+
+ul {
+    list-style-type: none;
+}
+
+.caption {
+    font-size: var(--font-size-caption);
+}

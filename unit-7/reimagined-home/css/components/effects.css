@@ -1,0 +1,26 @@
+.icon-item {
+    filter: drop-shadow(2px 2px 2px currentColor);
+    width: 5%;
+    height: auto;
+}
+
+.clip-path-img {
+    clip-path: polygon(25% 9%,
+            75% 0,
+            70% 90%,
+            0 100%);
+
+    transition: clip-path 500ms ease-in-out;
+
+    &:hover {
+        clip-path: polygon(20% 20%,
+                80% 35%,
+                80% 75%,
+                30% 100%);
+    }
+}
+
+.mask-image-img {
+    -webkit-mask-image: linear-gradient(to bottom, black 40%, transparent 100%);
+    mask-image: linear-gradient(to bottom, black 40%, transparent 100%);
+}

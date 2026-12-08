@@ -1,0 +1,27 @@
+/* External Link to be used on Page Links */
+
+.icon {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    vertical-align: -0.125em;
+    flex-shrink: 0;
+    margin-inline: var(--spacing-sm);
+    color: currentColor;
+}
+
+.assignment-link {
+    display: flex;
+    flex-direction: row;
+}
+
+.assignments .card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+
+    h4 {
+        margin: 0;
+    }
+}
