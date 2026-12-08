@@ -51,3 +51,31 @@
     --shadow-lg: 2px 6px 12px var(--color-shadow-lg);
 
 }
+
+
+
+/* 
+- Calc, clamp, min, max 
+- Custom variables and colors
+- :is(), :where(), :has(), :focus-visible
+- Marker, Backdrop, and Selection?
+- @custom-media for breakpoints?
+- oklch, color-mix
+- light-dark color scheme
+- Print color adjust?
+- shadows and gradient, filter and backdrop filter
+- Clip path and mask image
+- Grid areas and named lines
+- Aspect ratio and object fit
+- Subgrid
+- Scroll snap carousel
+- CSS masonry?
+- Modular Scale Tokens and Typographic Rhythm
+- Form control styling?
+- Transitions
+- Scroll-driven animations
+- Styling SVG with CSS
+
+
+
+*/

@@ -1,0 +1,17 @@
+.pillar-grid,
+.pathway-grid {
+    display: flex;
+    flex-direction: column;
+    padding-block: var(--spacing-xl);
+    gap: clamp(var(--spacing-md), 2vw, var(--spacing-lg));
+
+
+    @media (width >=768px) {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+}
+
+section {
+    margin-block: calc(var(--spacing-xl) * 3);
+}
