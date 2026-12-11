@@ -1,4 +1,5 @@
 .story-carousel {
+    grid-column: full-start / full-end;
     display: flex;
     gap: 1rem;
     padding: 1rem;
@@ -40,20 +41,3 @@
     border-radius: var(--radius-lg);
     padding-inline: var(--spacing-md);
 }
-
-
-/* Mandatory issue demo */
-/* See the "scroll-snap-carousel" page demo on the BYU-Idaho CSS website for a better visual example of this. */
-/*
-.carousel {
-    display: flex;
-    flex-direction: column;
-    height: 400px;
-    overflow-y: auto;
-    scroll-snap-type: y mandatory;
-}
-
-.carousel-card {
-    min-height: 800px;
-    scroll-snap-align: start;
-}*/

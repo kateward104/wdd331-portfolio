@@ -1,67 +1,30 @@
-/* Main page grid */
+/* Main page */
 .home {
-    --text-placement: wide-start / wide-end;
-    --content-placement: wide-start / wide-end;
-    --full-width-placement: full-start / full-end;
-
     display: grid;
     grid-template-columns:
-        [full-start] minmax(0, 1fr) [wide-start] minmax(0, min(var(--content-wide-max),
-                calc(100% - 2 * var(--page-gutter)))) [wide-end] minmax(0, 1fr) [full-end];
+        [full-start] minmax(var(--page-gutter), 2fr) [content-start] 1fr [content-end] 1fr [full-end];
 }
 
-/* Main sections inherit the page grid */
-.home>section {
+/* Standard sections */
+.home>* {
+    grid-column: content-start / content-end;
+}
+
+/* Full-width sections */
+.home>.full-width {
     grid-column: full-start / full-end;
-
-    display: grid;
-    grid-template-columns: subgrid;
-}
-
-/* Default placement for section contents */
-.home>section>* {
-    grid-column: var(--placement, var(--content-placement));
-    min-width: 0;
-}
-
-/* Text */
-.section-intro {
-    --placement: var(--text-placement);
-
-    width: min(100%, var(--content-text-max));
-    justify-self: center;
-}
-
-/* Standard content */
-.wide {
-    --placement: var(--content-placement);
-    width: 100%;
-}
-
-/* Full-width content */
-.full-width {
-    --placement: var(--full-width-placement);
-    width: 100%;
 }
 
 /* Hero */
-.hero {
-    --placement: var(--full-width-placement);
-    margin: 0;
+.hero,
+.pillar-grid,
+.pathway-grid,
+.site-header {
+    margin-block: 0;
+    grid-column: full-start / full-end;
 }
 
 .hero-video {
-    --placement: var(--full-width-placement);
+    display: block;
     width: 100%;
-}
-
-.hero-content {
-    --placement: var(--text-placement);
-}
-
-/* Pillar cards */
-.pillar-grid {
-    --placement: var(--full-width-placement);
-    width: 100%;
-    margin: 0;
 }

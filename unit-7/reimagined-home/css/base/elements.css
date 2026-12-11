@@ -2,8 +2,7 @@ body {
     font-family: var(--font-family-body);
     color: var(--color-text);
     background-color: var(--color-bg);
-    line-height: 1.6;
-    padding: var(--spacing-lg);
+    line-height: 1.4;
 }
 
 header {
@@ -12,15 +11,10 @@ header {
 }
 
 main {
-    flex: 1;
-    max-width: 64rem;
     width: 100%;
-    margin-block: var(--spacing-lg);
-    margin-inline: auto;
-    padding-inline: var(--spacing-md, 1rem);
 
     section {
-        margin-bottom: var(--spacing-xl, 3rem);
+        margin-block: calc(var(--spacing-xl) * 3);
     }
 }
 
@@ -35,7 +29,7 @@ h2,
 h3 {
     color: var(--color-text-headers);
     font-family: var(--font-family-heading);
-    font-weight: 700;
+    /*font-weight: 700; */
     font-size: var(--font-size-heading-lg);
 }
 
@@ -45,7 +39,7 @@ h5,
 h6 {
     color: var(--color-text-headers);
     font-family: var(--font-family-heading);
-    font-weight: 500;
+    /*font-weight: 500;*/
     font-size: var(--font-size-heading-sm);
     /*padding-block: clamp(var(--spacing-xs), 2vw, var(--spacing-sm));*/
 }
@@ -70,9 +64,11 @@ a:not(nav a) {
     }
 }
 
-img {
+img:not(.site-logo) {
     width: 100%;
     height: auto;
+    aspect-ratio: 16/9;
+    object-fit: cover;
 }
 
 

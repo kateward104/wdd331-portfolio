@@ -1,26 +1,22 @@
-.icon-item {
-    filter: drop-shadow(2px 2px 2px currentColor);
-    width: 5%;
-    height: auto;
-}
-
 .clip-path-img {
-    clip-path: polygon(25% 9%,
-            75% 0,
-            70% 90%,
-            0 100%);
+    aspect-ratio: 16 / 9;
+    width: 100%;
+    height: auto;
 
-    transition: clip-path 500ms ease-in-out;
+    @media (width >=768px) {
+        aspect-ratio: 9 / 16;
+        clip-path: polygon(35% 55%,
+                55% 55%,
+                65% 75%,
+                25% 75%);
 
-    &:hover {
-        clip-path: polygon(20% 20%,
-                80% 35%,
-                80% 75%,
-                30% 100%);
+        transition: clip-path 700ms ease-in-out;
+
+        &:hover {
+            clip-path: polygon(25% 9%,
+                    75% 0%,
+                    70% 100%,
+                    0% 90%);
+        }
     }
-}
-
-.mask-image-img {
-    -webkit-mask-image: linear-gradient(to bottom, black 40%, transparent 100%);
-    mask-image: linear-gradient(to bottom, black 40%, transparent 100%);
 }

@@ -2,12 +2,12 @@
 
 .icon {
     display: inline-block;
-    width: 1em;
-    height: 1em;
+    width: 3em;
+    height: 3em;
     vertical-align: -0.125em;
     flex-shrink: 0;
     margin-inline: var(--spacing-sm);
-    color: currentColor;
+    color: var(--color-accent);
 }
 
 .assignment-link {

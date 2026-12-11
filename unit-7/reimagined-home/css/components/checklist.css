@@ -1,0 +1,119 @@
+.checklist-combo {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+
+    @media (width >=768px) {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+}
+
+
+
+.checklist {
+
+    li {
+        display: flex;
+        align-content: center;
+    }
+
+    .title {
+        display: flex;
+
+        h1 {
+            text-align: center;
+            align-content: center;
+        }
+    }
+
+    button {
+        align-content: center;
+    }
+
+    .checklist-group {
+        padding-block: var(--spacing-lg);
+        width: 2fr;
+    }
+
+    .icon {
+        width: 2em;
+        height: 2em;
+    }
+
+    .print-link {
+        display: flex;
+        align-content: center;
+        box-shadow: none;
+        color: currentColor;
+        stroke: none;
+        margin-inline: var(--spacing-lg);
+    }
+
+    img {
+        width: 600px;
+        height: 50%;
+        align-content: center;
+    }
+}
+
+p,
+span {
+    display: grid;
+    align-content: center;
+    padding-block: var(--spacing-sm);
+}
+
+
+@media print {
+
+    /* 1. Hide everything on the page by default */
+    body * {
+        visibility: hidden;
+    }
+
+    /* 2. Make the target section and all its children visible */
+    .checklists * {
+        visibility: visible;
+
+        h3,
+        svg,
+        a {
+            color: black;
+        }
+    }
+
+    /* 3. Move the target section to the top-left of the printed page */
+    .checklists {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 800px;
+    }
+
+    a[href]::after {
+        content: " (" attr(href) ")";
+        font-size: 0.9em;
+        color: #555;
+    }
+
+    a {
+        text-decoration: none;
+    }
+
+    /* Hide the SVG */
+    .icon {
+        display: none;
+    }
+
+    /* Create a square checkbox */
+    .prep-list li::before {
+        content: "";
+        display: inline-block;
+        width: 20px;
+        height: 20px;
+        border: 3px solid black;
+        margin: 10px;
+    }
+}

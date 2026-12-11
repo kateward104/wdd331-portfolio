@@ -13,6 +13,55 @@
 </head>
 
 <body>
+    <svg xmlns="http://www.w3.org/2000/svg" style="display: none;" aria-hidden="true">
+
+        <!-- Handshake Icon -->
+        <symbol id="icon-handshake" viewBox="0 0 24 24">
+            <path
+                d="M19.414 14.414C21 12.828 22 11.5 22 9.5a5.5 5.5 0 0 0-9.591-3.676.6.6 0 0 1-.818.001A5.5 5.5 0 0 0 2 9.5c0 2.3 1.5 4 3 5.5l5.535 5.362a2 2 0 0 0 2.879.052 2.12 2.12 0 0 0-.004-3 2.124 2.124 0 1 0 3-3 2.124 2.124 0 0 0 3.004 0 2 2 0 0 0 0-2.828l-1.881-1.882a2.41 2.41 0 0 0-3.409 0l-1.71 1.71a2 2 0 0 1-2.828 0 2 2 0 0 1 0-2.828l2.823-2.762" />
+        </symbol>
+
+        <!-- Book Icon-->
+        <symbol id="icon-cap" viewBox="0 0 24 24">
+            <path
+                d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+            <path d="M22 10v6" />
+            <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+        </symbol>
+
+        <!-- Group Icon -->
+        <symbol id="icon-group" viewBox="0 0 24 24">
+            <path d="M17 21a5 5 0 0 0-10 0" />
+            <path d="M22 10.5a3.5 3.5 0 0 0-5.507-2.868" />
+            <path d="M7.507 7.632A3.5 3.5 0 0 0 2 10.5" />
+            <circle cx="12" cy="13" r="3" />
+            <circle cx="18.5" cy="4.5" r="2.5" />
+            <circle cx="5.5" cy="4.5" r="2.5" />
+        </symbol>
+
+        <!-- Briefcase Icon-->
+        <symbol id="icon-briefcase" viewBox="0 0 24 24">
+            <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+            <rect width="20" height="14" x="2" y="6" rx="2" />
+        </symbol>
+
+        <!-- Printer Icon -->
+        <symbol id="icon-printer" viewBox="0 0 24 24">
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+            <path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6" />
+            <rect x="6" y="14" width="12" height="8" rx="1" />
+        </symbol>
+
+        <symbol id="icon-check" viewBox="0 0 24 24">
+            <path d="m5 12 5 5L20 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+        </symbol>
+
+        <symbol id="icon-checkbox" viewBox="0 0 24 24">
+
+        </symbol>
+
+    </svg>
 
     <!-- HEADER -->
     <header class="site-header">
@@ -32,10 +81,11 @@
 
             <nav class="site-nav" aria-label="Main navigation">
                 <ul>
-                    <li><a href="#pillars">Our University</a></li>
-                    <li><a href="#get-started">Get Started</a></li>
-                    <li><a href="#differences">Discover BYU-I</a></li>
-                    <li><a href="#parents">For Parents</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Academics</a></li>
+                    <li><a href="#">Admissions</a></li>
+                    <li><a href="#">Student Life</a></li>
+                    <li><a href="#">Cost and Aid</a></li>
                     <li>
                         <details class="theme-menu">
                             <summary class="theme-control">
@@ -63,7 +113,6 @@
                 </ul>
             </nav>
         </div>
-
     </header>
 
 
@@ -97,95 +146,103 @@
         </section>
 
         <!-- UNIVERSITY PILLARS -->
-        <section class="pillars">
+        <section class="section-intro">
+            <p class="eyebrow">The BYU-Idaho Experience</p>
+            <h1>Welcome To BYU-Idaho! More than an education.</h1>
+            <p>
+                [Introduce the four pillars and explain how
+                they contribute to the student experience.]
+            </p>
+        </section>
 
-            <div class="section-intro">
-                <p class="eyebrow">The BYU-Idaho Experience</p>
-                <h2>Welcome To BYU-Idaho! More than an education.</h2>
-                <p>
-                    [Introduce the four pillars and explain how
-                    they contribute to the student experience.]
-                </p>
-            </div>
+        <section class="pillar-grid">
+            <article class="pillar-card">
+                <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <use href="#icon-handshake"></use>
+                </svg>
+                <h3>Discipleship</h3>
+                <p>Creating opportunities to help students become more like the Savior.</p>
+            </article>
 
-            <div class="pillar-grid">
-                <article class="card">
-                    <img src="images/devotional-close-up.png" alt="2 students listening to a devotional talk">
-                    <h3>Discipleship</h3>
-                    <p>[Describe the spiritual opportunities and values.]</p>
-                </article>
+            <article class="pillar-card">
+                <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <use href="#icon-cap"></use>
+                </svg>
+                <h3>Academics</h3>
+                <p>Providing quality classes and teaching from qualified professors.</p>
+            </article>
 
-                <article class="card">
-                    <img src="images/in-class.jpg" alt="Student listening to a class lecture.">
-                    <h3>Academics</h3>
-                    <p>[Describe the academic experience and opportunities.]</p>
-                </article>
+            <article class="pillar-card">
+                <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <use href="#icon-group"></use>
+                </svg>
+                <h3>Campus Life</h3>
+                <p>Activites, events, and opportunities to make new connections.</p>
+            </article>
 
-                <article class="card">
-                    <img src="images/bull-riding.jpg"
-                        alt="Student riding a mechanical bull with surprise and active concentration.">
-                    <h3>Campus Life</h3>
-                    <p>[Describe student life, activities, and community.]</p>
-                </article>
+            <article class="pillar-card">
+                <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <use href="#icon-briefcase"></use>
+                </svg>
+                <h3>Career Preparation</h3>
+                <p>Getting students ready to enter the workforce.</p>
+            </article>
+        </section>
 
-                <article class="card">
-                    <img src="images/one-on-one.jpg"
-                        alt="Student sitting with a mentor at a computer getting help on their resume.">
-                    <h3>Career Preparation</h3>
-                    <p>[Describe how students prepare for their careers.]</p>
-                </article>
-
-            </div>
+        <section class="mission-statement">
+            <h1>Brigham Young University-Idaho aims to develop disciples of Jesus Christ who are leaders in their homes,
+                the Church, and their communities through a framework guided by The Church of Jesus Christ of Latter-day
+                Saints.</h1>
         </section>
 
 
         <!-- STUDENT PATHWAYS -->
-        <section class="pathways">
-
-            <div class="section-intro">
-                <p class="eyebrow">Your Next Step</p>
-                <h2>Which best describes you?</h2>
+        <section class="section-intro">
+            <h2>Next Steps: Which Best Describes You?</h2>
+            <p>
+                Everyone starts somewhere. Find the information
+                that makes sense for where you are right now.
+            </p>
+        </section>
+        <section class="pathway-grid">
+            <article class="card">
+                <img src="images/walking-i-center.jpg" alt="Students smiling and walking out of the I-Center.">
+                <h3>I'm BYU-I Bound!</h3>
                 <p>
-                    Everyone starts somewhere. Find the information
-                    that makes sense for where you are right now.
+                    I've made my decision. What do I need
+                    to do before I arrive?
                 </p>
-            </div>
+                <a class="button" href="#get-started">View Checklist</a>
+            </article>
 
-            <div class="pathway-grid">
-                <article class="pathway-card">
-                    <h3>I'm BYU-I bound</h3>
-                    <p>
-                        I've made my decision. What do I need
-                        to do before I arrive?
-                    </p>
-                    <a class="button" href="#get-started">View Checklist</a>
-                </article>
+            <article class="card">
+                <img src="images/rexburg.jpg" alt="Arial view of the Rexburg Idaho temple.">
+                <h3>I'm Exploring</h3>
+                <p>
+                    I'm interested in BYU-Idaho and want to
+                    learn more about what it offers.
+                </p>
+                <a class="button" href="#differences">Learn About Rexburg and BYU-I</a>
+            </article>
 
-                <article class="pathway-card">
-                    <h3>I'm exploring</h3>
-                    <p>
-                        I'm interested in BYU-Idaho and want to
-                        learn more about what it offers.
-                    </p>
-                    <a class="button" href="#differences">Learn About Rexburg and BYU-I</a>
-                </article>
-
-                <article class="pathway-card">
-                    <h3>I'm still deciding</h3>
-                    <p>
-                        I have questions and would like more
-                        information before getting started.
-                    </p>
-                    <a class="button" href="#learn-more">Discover Your Options</a>
-                </article>
-
-            </div>
+            <article class="card">
+                <img src="images/in-class.jpg" alt="Student sitting in class.">
+                <h3>I'm Still Deciding</h3>
+                <p>
+                    I have questions and would like more
+                    information before getting started.
+                </p>
+                <a class="button" href="#learn-more">Discover Your Options</a>
+            </article>
         </section>
 
 
         <!-- PREPARATION CHECKLIST -->
         <section class="get-started" id="get-started">
-
             <div class="section-intro">
                 <p class="eyebrow">Ready for What's Next?</p>
                 <h2>Your next steps, made simple.</h2>
@@ -193,91 +250,109 @@
                     [Introduce the process of preparing to attend
                     BYU-Idaho. Include a reassuring message.]
                 </p>
+        </section>
+
+        <section class="checklist">
+            <div class="title">
+                <h1>Checklist</h1>
+                <button type="checklist-button" class="print-link" onclick="window.print()">
+                    <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <use href="#icon-printer"></use>
+                        <span>Print Page</span>
+                    </svg>
+                </button>
             </div>
+            <div class="checklist-combo">
+                <div class="checklists">
+                    <div class="checklist-group">
+                        <h3>Before You Arrive</h3>
+                        <ul class="prep-list">
+                            <li>
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="#icon-check"></use>
+                                </svg>
+                                <p><a href="https://application.byui.edu/">Apply</a> and receive an admission
+                                    decision.</p>
+                            </li>
 
-            <div class="checklist">
+                            <li>
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="#icon-check"></use>
+                                </svg>
+                                <p>Explore <a
+                                        href="https://www.byui.edu/financial-aid/explore-byui-scholarships">financial
+                                        aid and scholarships.</a></p>
+                            </li>
 
-                <div class="checklist-group">
-                    <h3>Before You Arrive</h3>
+                            <li>
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="#icon-check"></use>
+                                </svg>
+                                <p>Research student <a href="https://www.byui.edu/housing/">housing</a> options.</p>
+                            </li>
+                        </ul>
+                    </div>
 
-                    <ul class="prep-list">
-                        <li>
-                            <svg aria-hidden="true">
-                                <use href="#icon-check"></use>
-                            </svg>
-                            <span>Apply and receive an admission decision.</span>
-                        </li>
+                    <div class="checklist-group">
+                        <h3>Getting Ready</h3>
 
-                        <li>
-                            <svg aria-hidden="true">
-                                <use href="#icon-check"></use>
-                            </svg>
-                            <span>Explore financial aid and scholarships.</span>
-                        </li>
+                        <ul class="prep-list">
+                            <li>
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="#icon-check"></use>
+                                </svg>
+                                <p>Complete required onboarding steps and resolve any <a
+                                        href="https://www.byui.edu/registration/resolve-holds">holds.</a></p>
+                            </li>
 
-                        <li>
-                            <svg aria-hidden="true">
-                                <use href="#icon-check"></use>
-                            </svg>
-                            <span>Research student housing options.</span>
-                        </li>
-                    </ul>
+                            <li>
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="#icon-check"></use>
+                                </svg>
+                                <p><a href="https://www.byui.edu/registration/how-to-register">Register</a> for classes.
+                                </p>
+                            </li>
+
+                            <li>
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="#icon-check"></use>
+                                </svg>
+                                <p>Plan your move to Rexburg.</p>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="checklist-group">
+                        <h3>Your First Week</h3>
+
+                        <ul class="prep-list">
+                            <li>
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="#icon-check"></use>
+                                </svg>
+                                <p>Attend <a href="https://www.byui.edu/fye/nso">orientation.</a></p>
+                            </li>
+
+                            <li>
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="#icon-check"></use>
+                                </svg>
+                                <p>Locate your classrooms.</p>
+                            </li>
+
+                            <li>
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="#icon-check"></use>
+                                </svg>
+                                <p>Get familiar with campus resources.</p>
+                            </li>
+                        </ul>
+                    </div>
                 </div>
-
-                <div class="checklist-group">
-                    <h3>Getting Ready</h3>
-
-                    <ul class="prep-list">
-                        <li>
-                            <svg aria-hidden="true">
-                                <use href="#icon-check"></use>
-                            </svg>
-                            <span>Complete required onboarding steps.</span>
-                        </li>
-
-                        <li>
-                            <svg aria-hidden="true">
-                                <use href="#icon-check"></use>
-                            </svg>
-                            <span>Register for classes.</span>
-                        </li>
-
-                        <li>
-                            <svg aria-hidden="true">
-                                <use href="#icon-check"></use>
-                            </svg>
-                            <span>Plan your move to Rexburg.</span>
-                        </li>
-                    </ul>
+                <div class="university-pictures">
+                    <img class="clip-path-img" src="images/byui-students-close-up.jpg">
                 </div>
-
-                <div class="checklist-group">
-                    <h3>Your First Week</h3>
-
-                    <ul class="prep-list">
-                        <li>
-                            <svg aria-hidden="true">
-                                <use href="#icon-check"></use>
-                            </svg>
-                            <span>Attend orientation.</span>
-                        </li>
-
-                        <li>
-                            <svg aria-hidden="true">
-                                <use href="#icon-check"></use>
-                            </svg>
-                            <span>Locate your classrooms.</span>
-                        </li>
-
-                        <li>
-                            <svg aria-hidden="true">
-                                <use href="#icon-check"></use>
-                            </svg>
-                            <span>Get familiar with campus resources.</span>
-                        </li>
-                    </ul>
-                </div>
-
             </div>
         </section>
 
@@ -335,72 +410,69 @@
         <section class="differences" id="differences">
 
             <div class="section-intro">
-                <p class="eyebrow">Discover Something Different</p>
                 <h2>What makes BYU-Idaho unique?</h2>
                 <p>
                     [Introduce the experiences and opportunities
                     that make BYU-Idaho distinctive.]
                 </p>
             </div>
-
             <div class="story-carousel">
-
                 <article class="story-card">
-                    <img src="images/.jpg" alt="[Describe a classroom learning experience]">
+                    <img src="images/faculty-help.jpg" alt="Professor helping student look at data in class.">
                     <div class="story-content">
                         <h3>Personal Learning</h3>
                         <p>
-                            [Discuss class experiences, professors,
-                            and opportunities for individual attention.]
+                            Smaller class sizes at BYU-Idaho allow for more one-on-one help and attention from faculty,
+                            who are dedicated to helping students grow and succeed.
                         </p>
                     </div>
                 </article>
 
                 <article class="story-card">
-                    <img src="images/professional-projects.jpg"
-                        alt="[Describe students working on a professional project]">
+                    <img src="images/ibc.jpg" alt="Students at a book working on a business for their IBC class.">
                     <div class="story-content">
                         <h3>Learning by Doing</h3>
                         <p>
-                            [Discuss IBCs, professional projects,
-                            and real-world learning.]
+                            Students get the chance to participate in practical and real-world projects like IBC, career
+                            fairs, internships, more to help students build their skills.
                         </p>
                     </div>
                 </article>
 
                 <article class="story-card">
-                    <img src="images/rexburg-outdoors.jpg" alt="[Describe outdoor recreation near Rexburg]">
+                    <img src="images/rock-climbing.jpg" alt="Student repelling off the side of a cliff.">
                     <div class="story-content">
                         <h3>Life in Rexburg</h3>
                         <p>
-                            [Discuss the community, outdoor recreation,
-                            and nearby attractions.]
+                            From hiking, to skiing, to bonfires, and campus/local entertainment, Rexburg has no shortage
+                            of adventures if you know where to look.
                         </p>
                     </div>
                 </article>
 
                 <article class="story-card">
-                    <img src="images/devotional.jpg" alt="[Describe a university devotional gathering]">
+                    <img src="images/scripture-study-group.jpg" alt="[Describe a university devotional gathering]">
                     <div class="story-content">
                         <h3>Growing Together</h3>
                         <p>
-                            [Discuss devotionals, spiritual growth,
-                            and the university's shared values.]
+                            Participate in YSA wards, weekly devotionals, and class prayers as we seek to bring the
+                            Spirit into our learning and all that we do at BYU-I.
                         </p>
                     </div>
                 </article>
 
                 <article class="story-card">
-                    <img src="images/career-experience.jpg"
-                        alt="[Describe students preparing for professional careers]">
+                    <img src="images/one-on-one.jpg"
+                        alt="Student sitting with a mentor at a computer getting help on their resume.">
                     <div class="story-content">
                         <h3>Preparing for the Future</h3>
                         <p>
-                            [Discuss career preparation and professional development.]
+                            Part of gaining an education is building skills to further your career. BYU-I has career
+                            fairs, a Career Center, student mentors, and many more resources dedicated to help you make
+                            the most of your time and be ready to enter the work force.
                         </p>
                     </div>
                 </article>
-
             </div>
         </section>
 
@@ -466,18 +538,6 @@
         <a href="#home">Back to Top ↑</a>
 
     </footer>
-
-
-    <!-- SIMPLE SVG ICON SPRITE -->
-    <!-- Add additional icons here as needed. -->
-    <svg xmlns="http://www.w3.org/2000/svg" hidden>
-
-        <symbol id="icon-check" viewBox="0 0 24 24">
-            <path d="m5 12 5 5L20 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                stroke-linejoin="round" />
-        </symbol>
-
-    </svg>
 
 </body>
 
