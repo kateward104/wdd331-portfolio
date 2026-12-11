@@ -21,3 +21,19 @@
     white-space: nowrap;
     border: 0;
 }
+
+
+.mission-statement {
+    height: 450px;
+    padding: var(--spacing-xl);
+    grid-column: full-start / full-end;
+    background-color: var(--color-accent);
+    text-align: center;
+    align-content: center;
+
+    h1 {
+        display: flex;
+        text-wrap: wrap;
+        color: var(--color-bg);
+    }
+}

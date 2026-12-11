@@ -29,14 +29,16 @@ html {
     /* ---- Semantic tokens ---- */
     --color-bg: light-dark(var(--seed-bg), oklch(0.18 0.02 260));
     --color-surface: light-dark(var(--seed-surface), oklch(0.22 0.03 260));
-    --color-text: light-dark(var(--seed-text), var(--seed-bg));
-    --color-text-headers: light-dark(var(--seed-accent), var(--seed-border));
+    --color-text: light-dark(var(--seed-text), var(--seed-border));
+    --color-text-headers: light-dark(var(--seed-accent), var(--seed-bg));
     --color-accent: light-dark(var(--seed-accent), var(--accent-200));
     --color-accent-hover: light-dark(var(--seed-accent-hover), var(--accent-400));
     --color-link: light-dark(var(--seed-link), var(--accent-300));
     --color-link-hover: light-dark(var(--seed-link-hover), var(--accent-400));
     --color-border: light-dark(var(--seed-border), oklch(0.32 0.02 260));
     --color-border-strong: light-dark(var(--seed-border-strong), oklch(29.801% 0.04786 256.246));
+    --color-button-text: light-dark(var(--color-bg), var(--seed-accent));
+    --color-button-hover: light-dark(color-mix(var(--color-accent) 80%, black), color-mix(var(--color-accent) 50%, white));
     --color-shadow-sm: light-dark(rgba(31, 31, 31, 0.585), rgba(118, 117, 117, 0.585));
     --color-shadow-md: light-dark(rgba(31, 31, 31, 0.585), rgba(118, 117, 117, 0.585));
     --color-shadow-lg: light-dark(rgba(31, 31, 31, 0.585), rgba(118, 117, 117, 0.585));

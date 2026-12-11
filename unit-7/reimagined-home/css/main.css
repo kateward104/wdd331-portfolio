@@ -12,12 +12,13 @@
 
 @import url('components/nav.css') layer(components);
 @import url('components/theme-toggle.css') layer(components);
-@import url('components/cards.css') layer(components);
+@import url('components/cards-and-buttons.css') layer(components);
 @import url('components/buttons.css') layer(components);
 @import url('components/effects.css') layer(components);
 @import url('components/icons.css') layer(components);
 @import url('components/hero.css') layer(components);
 @import url('components/pillars.css') layer(components);
 @import url('components/carousel.css') layer(components);
+@import url('components/checklist.css') layer(components);
 
 @import url('utilities/utilities.css') layer(utilities);

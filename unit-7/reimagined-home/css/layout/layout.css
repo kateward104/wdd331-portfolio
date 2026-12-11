@@ -1,8 +1,29 @@
+.site-header {
+    width: 100%;
+}
+
+/* Disclaimer banner */
+.site-notice {
+    width: 100%;
+    text-align: center;
+}
+
+/* Header content stays constrained */
+.header-content {
+    width: min(var(--content-wide-max),
+            calc(100% - 2 * var(--page-gutter)));
+    margin-inline: auto;
+}
+
+
 .pillar-grid,
 .pathway-grid {
     display: flex;
     flex-direction: column;
+    align-content: center;
+    justify-content: center;
     padding-block: var(--spacing-xl);
+    padding-inline: var(--spacing-md);
     gap: clamp(var(--spacing-md), 2vw, var(--spacing-lg));
 
 
@@ -10,8 +31,4 @@
         flex-direction: row;
         flex-wrap: wrap;
     }
-}
-
-section {
-    margin-block: calc(var(--spacing-xl) * 3);
 }

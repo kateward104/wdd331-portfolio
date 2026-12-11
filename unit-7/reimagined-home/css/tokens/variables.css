@@ -50,6 +50,9 @@
     --shadow-md: 2px 4px 7px var(--color-shadow-md);
     --shadow-lg: 2px 6px 12px var(--color-shadow-lg);
 
+    /* Page Gutter */
+    --page-gutter: 2em;
+
 }
 
 
