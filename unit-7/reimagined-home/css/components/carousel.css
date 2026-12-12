@@ -1,43 +1,35 @@
 .story-carousel {
     grid-column: full-start / full-end;
+
     display: flex;
-    gap: 1rem;
-    padding: 1rem;
     gap: var(--spacing-lg);
 
-    /* This allows the browser to scroll horizontally when the cards extend beyond the available width. */
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+
     overflow-x: auto;
+    overflow-y: hidden;
 
-    /* Sets scroll snapping direction and behavior */
-    /* Change this to "proximity" instead of "mandatory" to allow for more free scrolling */
+    padding: var(--spacing-md);
+
     scroll-snap-type: x mandatory;
-
-    /* This prevents the end-of-carousel swipe from triggering the browser's back/forward navigation gesture. */
-    overscroll-behavior-x: contain;
-
     scroll-snap-stop: always;
-
-    @media (prefers-reduced-motion: reduce) {
-
-        /* Guard decorative animations, not the snap itself */
-        .slide-animation {
-            animation: none;
-            transition: none;
-        }
-    }
+    overscroll-behavior-x: contain;
 }
 
 .story-card {
-    /* This controls the placement of the cards in the carousel. Change this to "start" or "end" to see how it affects the snapping behavior */
-    scroll-snap-align: center;
-
-    flex: 0 0 clamp(300px, 80vw, 800px);
-
-    /* Extra styling for the cards */
-    padding: var(--spacing-sm);
+    flex: 0 0 80%;
     min-height: 250px;
-    margin: var(--spacing-lg);
-    outline: 3px solid var(--color-accent);
+    background-color: var(--color-accent);
+
+    h3,
+    p {
+        color: var(--color-bg);
+    }
+
+    scroll-snap-align: start;
+
+    padding: var(--spacing-lg);
     border-radius: var(--radius-lg);
-    padding-inline: var(--spacing-md);
 }

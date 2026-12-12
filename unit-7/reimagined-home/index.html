@@ -57,8 +57,8 @@
                 stroke-linejoin="round" />
         </symbol>
 
-        <symbol id="icon-checkbox" viewBox="0 0 24 24">
-
+        <symbol id="icon-right-arrow" viewBox="0 0 24 24">
+            <path d="m9 18 6-6-6-6" />
         </symbol>
 
     </svg>
@@ -66,8 +66,10 @@
     <!-- HEADER -->
     <header class="site-header">
 
-        <!-- Student-work announcement -->
         <div class="site-notice">
+            <div class="status">
+                <span class="status-badge">Disclaimer!</span>
+            </div>
             <p>
                 Unofficial student project created for WDD 331R.
                 Not an official BYU-Idaho website.
@@ -75,17 +77,16 @@
         </div>
 
         <div class="header-content">
-            <a href="#">
-                <img class="site-logo" src="images/byuilogo.png" alt="BYU-Idaho Logo">
-            </a>
-
             <nav class="site-nav" aria-label="Main navigation">
                 <ul>
-                    <li><a href="#">About</a></li>
-                    <li><a href="#">Academics</a></li>
-                    <li><a href="#">Admissions</a></li>
-                    <li><a href="#">Student Life</a></li>
-                    <li><a href="#">Cost and Aid</a></li>
+                    <li><a href="index.html">
+                            <img class="site-logo" src="images/byuilogo.png" alt="BYU-Idaho Logo">
+                        </a></li>
+                    <li><a href="https://www.byui.edu/about/mission">About</a></li>
+                    <li><a href="https://www.byui.edu/majors/">Academics</a></li>
+                    <li><a href="https://www.byui.edu/admissions/apply">Admissions</a></li>
+                    <li><a href="https://www.byui.edu/student-activities/">Student Life</a></li>
+                    <li><a href="https://www.byui.edu/financial-aid/tuition-expenses">Cost and Aid</a></li>
                     <li>
                         <details class="theme-menu">
                             <summary class="theme-control">
@@ -115,7 +116,6 @@
         </div>
     </header>
 
-
     <main class="home">
         <div class="scroll-progress-bar"></div>
         <!-- HERO -->
@@ -128,30 +128,21 @@
             <div class="hero-content">
                 <h1>Christ-Centered. Student Focused.</h1>
             </div>
-            <!--
-            <div class="hero-content">
-                <p class="eyebrow">Welcome to BYU-Idaho</p>
-
-                <h1>Find your place. Discover your purpose.</h1>
-
-                <p>
-                    [Write a short introduction to the BYU-Idaho
-                    experience and what makes this university special.]
-                </p>
-
-                <a class="button" href="#pillars">
-                    Explore BYU-Idaho
-                </a>
-            </div>-->
         </section>
 
         <!-- UNIVERSITY PILLARS -->
         <section class="section-intro">
-            <p class="eyebrow">The BYU-Idaho Experience</p>
-            <h1>Welcome To BYU-Idaho! More than an education.</h1>
+            <h2>Welcome To BYU-Idaho!</h2>
             <p>
-                [Introduce the four pillars and explain how
-                they contribute to the student experience.]
+                BYU-Idaho is more than an education. As you attend, you will have opportunities to strengthen
+                your
+                testimony, enjoy campus life with other students, prepare for your career using our many
+                resources, and
+                of course, further your knowledge of your desired field. We hope that as you pursue your degree,
+                you
+                will come to know what it is like to truly have the BYU-Idaho experience, as we continue to
+                uphold the
+                legacy of the Spirit of Ricks.
             </p>
         </section>
 
@@ -180,7 +171,7 @@
                     <use href="#icon-group"></use>
                 </svg>
                 <h3>Campus Life</h3>
-                <p>Activites, events, and opportunities to make new connections.</p>
+                <p>Activities, events, and opportunities to make new connections.</p>
             </article>
 
             <article class="pillar-card">
@@ -194,8 +185,11 @@
         </section>
 
         <section class="mission-statement">
-            <h1>Brigham Young University-Idaho aims to develop disciples of Jesus Christ who are leaders in their homes,
-                the Church, and their communities through a framework guided by The Church of Jesus Christ of Latter-day
+            <h1>Brigham Young University-Idaho aims to develop disciples of Jesus Christ who are leaders in
+                their
+                homes,
+                the Church, and their communities through a framework guided by The Church of Jesus Christ of
+                Latter-day
                 Saints.</h1>
         </section>
 
@@ -216,17 +210,25 @@
                     I've made my decision. What do I need
                     to do before I arrive?
                 </p>
-                <a class="button" href="#get-started">View Checklist</a>
+                <a class="button" href="#get-started">View Checklist<svg class="icon-arrow" aria-hidden="true"
+                        focusable="false" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <use href="#icon-right-arrow"></use>
+                    </svg></a>
             </article>
 
             <article class="card">
-                <img src="images/rexburg.jpg" alt="Arial view of the Rexburg Idaho temple.">
+                <img src="images/rexburg.jpg" alt="Aerial view of the Rexburg Idaho temple.">
                 <h3>I'm Exploring</h3>
                 <p>
                     I'm interested in BYU-Idaho and want to
                     learn more about what it offers.
                 </p>
-                <a class="button" href="#differences">Learn About Rexburg and BYU-I</a>
+                <a class="button" href="#differences">Learn About Rexburg and BYU-I<svg class="icon-arrow"
+                        aria-hidden="true" focusable="false" width="24" height="24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <use href="#icon-right-arrow"></use>
+                    </svg></a>
             </article>
 
             <article class="card">
@@ -236,7 +238,11 @@
                     I have questions and would like more
                     information before getting started.
                 </p>
-                <a class="button" href="#learn-more">Discover Your Options</a>
+                <a class="button" href="#learn-more">Discover Your Options<svg class="icon-arrow" aria-hidden="true"
+                        focusable="false" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <use href="#icon-right-arrow"></use>
+                    </svg></a>
             </article>
         </section>
 
@@ -244,164 +250,113 @@
         <!-- PREPARATION CHECKLIST -->
         <section class="get-started" id="get-started">
             <div class="section-intro">
-                <p class="eyebrow">Ready for What's Next?</p>
-                <h2>Your next steps, made simple.</h2>
+                <h2>Ready To Get Started?</h2>
                 <p>
-                    [Introduce the process of preparing to attend
-                    BYU-Idaho. Include a reassuring message.]
+                    We know preparing for college can be intimidating and takes a lot of time, but never fear!
+                    Use the
+                    checklist below to cover lots of the big steps in applying and preparing for college, and
+                    don't
+                    forget to explore and have fun along the way!
                 </p>
+            </div>
         </section>
 
         <section class="checklist">
             <div class="title">
-                <h1>Checklist</h1>
-                <button type="checklist-button" class="print-link" onclick="window.print()">
+                <h2>Checklist</h2>
+                <button type="button" class="print-link" onclick="window.print()">
                     <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24" fill="none"
                         stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <use href="#icon-printer"></use>
-                        <span>Print Page</span>
                     </svg>
+                    <span>Print Page</span>
                 </button>
             </div>
-            <div class="checklist-combo">
-                <div class="checklists">
-                    <div class="checklist-group">
-                        <h3>Before You Arrive</h3>
-                        <ul class="prep-list">
-                            <li>
-                                <svg class="icon" aria-hidden="true">
-                                    <use href="#icon-check"></use>
-                                </svg>
-                                <p><a href="https://application.byui.edu/">Apply</a> and receive an admission
-                                    decision.</p>
-                            </li>
+            <div class="checklists">
+                <div class="checklist-group">
+                    <h3>Before You Arrive</h3>
+                    <ul class="prep-list">
+                        <li>
+                            <svg class="icon" aria-hidden="true">
+                                <use href="#icon-check"></use>
+                            </svg>
+                            <p><a href="https://application.byui.edu/">Apply</a> and receive an admission
+                                decision.</p>
+                        </li>
 
-                            <li>
-                                <svg class="icon" aria-hidden="true">
-                                    <use href="#icon-check"></use>
-                                </svg>
-                                <p>Explore <a
-                                        href="https://www.byui.edu/financial-aid/explore-byui-scholarships">financial
-                                        aid and scholarships.</a></p>
-                            </li>
+                        <li>
+                            <svg class="icon" aria-hidden="true">
+                                <use href="#icon-check"></use>
+                            </svg>
+                            <p>Explore <a href="https://www.byui.edu/financial-aid/explore-byui-scholarships">financial
+                                    aid and scholarships.</a></p>
+                        </li>
 
-                            <li>
-                                <svg class="icon" aria-hidden="true">
-                                    <use href="#icon-check"></use>
-                                </svg>
-                                <p>Research student <a href="https://www.byui.edu/housing/">housing</a> options.</p>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <div class="checklist-group">
-                        <h3>Getting Ready</h3>
-
-                        <ul class="prep-list">
-                            <li>
-                                <svg class="icon" aria-hidden="true">
-                                    <use href="#icon-check"></use>
-                                </svg>
-                                <p>Complete required onboarding steps and resolve any <a
-                                        href="https://www.byui.edu/registration/resolve-holds">holds.</a></p>
-                            </li>
-
-                            <li>
-                                <svg class="icon" aria-hidden="true">
-                                    <use href="#icon-check"></use>
-                                </svg>
-                                <p><a href="https://www.byui.edu/registration/how-to-register">Register</a> for classes.
-                                </p>
-                            </li>
-
-                            <li>
-                                <svg class="icon" aria-hidden="true">
-                                    <use href="#icon-check"></use>
-                                </svg>
-                                <p>Plan your move to Rexburg.</p>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <div class="checklist-group">
-                        <h3>Your First Week</h3>
-
-                        <ul class="prep-list">
-                            <li>
-                                <svg class="icon" aria-hidden="true">
-                                    <use href="#icon-check"></use>
-                                </svg>
-                                <p>Attend <a href="https://www.byui.edu/fye/nso">orientation.</a></p>
-                            </li>
-
-                            <li>
-                                <svg class="icon" aria-hidden="true">
-                                    <use href="#icon-check"></use>
-                                </svg>
-                                <p>Locate your classrooms.</p>
-                            </li>
-
-                            <li>
-                                <svg class="icon" aria-hidden="true">
-                                    <use href="#icon-check"></use>
-                                </svg>
-                                <p>Get familiar with campus resources.</p>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="university-pictures">
-                    <img class="clip-path-img" src="images/byui-students-close-up.jpg">
-                </div>
-            </div>
-        </section>
-
-
-        <!-- INTERACTIVE MAP -->
-        <section class="explore-map" id="map">
-
-            <div class="section-intro">
-                <p class="eyebrow">Life in Rexburg</p>
-                <h2>Explore the area.</h2>
-                <p>
-                    [Introduce Rexburg and the surrounding
-                    opportunities for recreation and exploration.]
-                </p>
-            </div>
-
-            <div class="map-layout">
-
-                <!-- Replace this placeholder with an SVG map -->
-                <div class="map-visual">
-                    <p>[Interactive SVG map goes here]</p>
-                    <!-- Add numbered interactive buttons or SVG markers -->
+                        <li>
+                            <svg class="icon" aria-hidden="true">
+                                <use href="#icon-check"></use>
+                            </svg>
+                            <p>Research student <a href="https://www.byui.edu/housing/">housing</a> options.</p>
+                        </li>
+                    </ul>
                 </div>
 
-                <!-- Keep location information available without hovering -->
-                <ol class="map-locations">
+                <div class="checklist-group">
+                    <h3>Getting Ready</h3>
 
-                    <li>
-                        <h3>01. BYU-Idaho Campus</h3>
-                        <p>[Describe the campus and student resources.]</p>
-                    </li>
+                    <ul class="prep-list">
+                        <li>
+                            <svg class="icon" aria-hidden="true">
+                                <use href="#icon-check"></use>
+                            </svg>
+                            <p>Complete required onboarding steps and resolve any <a
+                                    href="https://www.byui.edu/registration/resolve-holds">holds.</a></p>
+                        </li>
 
-                    <li>
-                        <h3>02. Downtown Rexburg</h3>
-                        <p>[Describe local businesses and community.]</p>
-                    </li>
+                        <li>
+                            <svg class="icon" aria-hidden="true">
+                                <use href="#icon-check"></use>
+                            </svg>
+                            <p><a href="https://www.byui.edu/registration/how-to-register">Register</a> for
+                                classes.
+                            </p>
+                        </li>
 
-                    <li>
-                        <h3>03. St. Anthony Sand Dunes</h3>
-                        <p>[Describe the nearby outdoor recreation.]</p>
-                    </li>
+                        <li>
+                            <svg class="icon" aria-hidden="true">
+                                <use href="#icon-check"></use>
+                            </svg>
+                            <p>Plan your move to Rexburg.</p>
+                        </li>
+                    </ul>
+                </div>
 
-                    <li>
-                        <h3>04. Yellowstone National Park</h3>
-                        <p>[Describe the nearby national park and attractions.]</p>
-                    </li>
+                <div class="checklist-group">
+                    <h3>Your First Week</h3>
 
-                </ol>
+                    <ul class="prep-list">
+                        <li>
+                            <svg class="icon" aria-hidden="true">
+                                <use href="#icon-check"></use>
+                            </svg>
+                            <p>Attend <a href="https://www.byui.edu/fye/nso">orientation.</a></p>
+                        </li>
 
+                        <li>
+                            <svg class="icon" aria-hidden="true">
+                                <use href="#icon-check"></use>
+                            </svg>
+                            <p>Locate your classrooms.</p>
+                        </li>
+
+                        <li>
+                            <svg class="icon" aria-hidden="true">
+                                <use href="#icon-check"></use>
+                            </svg>
+                            <p>Get familiar with campus resources.</p>
+                        </li>
+                    </ul>
+                </div>
             </div>
         </section>
 
@@ -410,10 +365,12 @@
         <section class="differences" id="differences">
 
             <div class="section-intro">
-                <h2>What makes BYU-Idaho unique?</h2>
+                <h2>What Makes BYU-Idaho Unique?</h2>
                 <p>
-                    [Introduce the experiences and opportunities
-                    that make BYU-Idaho distinctive.]
+                    Deciding which college to go to can be hard, so take some time to look and see what
+                    makes
+                    BYU-Idaho
+                    and living in Rexburg great and unique!
                 </p>
             </div>
             <div class="story-carousel">
@@ -422,7 +379,9 @@
                     <div class="story-content">
                         <h3>Personal Learning</h3>
                         <p>
-                            Smaller class sizes at BYU-Idaho allow for more one-on-one help and attention from faculty,
+                            Smaller class sizes at BYU-Idaho allow for more one-on-one help and attention
+                            from
+                            faculty,
                             who are dedicated to helping students grow and succeed.
                         </p>
                     </div>
@@ -433,7 +392,9 @@
                     <div class="story-content">
                         <h3>Learning by Doing</h3>
                         <p>
-                            Students get the chance to participate in practical and real-world projects like IBC, career
+                            Students get the chance to participate in practical and real-world projects like
+                            IBC,
+                            career
                             fairs, internships, more to help students build their skills.
                         </p>
                     </div>
@@ -444,18 +405,23 @@
                     <div class="story-content">
                         <h3>Life in Rexburg</h3>
                         <p>
-                            From hiking, to skiing, to bonfires, and campus/local entertainment, Rexburg has no shortage
+                            From hiking, to skiing, to bonfires, and campus/local entertainment, Rexburg has
+                            no
+                            shortage
                             of adventures if you know where to look.
                         </p>
                     </div>
                 </article>
 
                 <article class="story-card">
-                    <img src="images/scripture-study-group.jpg" alt="[Describe a university devotional gathering]">
+                    <img src="images/scripture-study-group.jpg"
+                        alt="Group of students sitting together studying and talking about the scriptures.">
                     <div class="story-content">
                         <h3>Growing Together</h3>
                         <p>
-                            Participate in YSA wards, weekly devotionals, and class prayers as we seek to bring the
+                            Participate in YSA wards, weekly devotionals, and class prayers as we seek to
+                            bring
+                            the
                             Spirit into our learning and all that we do at BYU-I.
                         </p>
                     </div>
@@ -467,9 +433,14 @@
                     <div class="story-content">
                         <h3>Preparing for the Future</h3>
                         <p>
-                            Part of gaining an education is building skills to further your career. BYU-I has career
-                            fairs, a Career Center, student mentors, and many more resources dedicated to help you make
-                            the most of your time and be ready to enter the work force.
+                            Part of gaining an education is building skills to further your career. BYU-I
+                            has
+                            career
+                            fairs, a Career Center, student mentors, and many more resources dedicated to
+                            help
+                            you
+                            make
+                            the most of your time and be ready to enter the workforce.
                         </p>
                     </div>
                 </article>
@@ -481,50 +452,67 @@
         <section class="learn-more" id="learn-more">
 
             <div class="section-intro">
-                <p class="eyebrow">For Parents and Families</p>
-                <h2>Helping your student take the next step.</h2>
+                <h2>Take The Next Step.</h2>
                 <p>
-                    [Write a welcoming introduction for parents
-                    and families supporting a prospective student.]
+                    Whether you are a student, parent, guardian, or friend, we understand that preparing for
+                    college can
+                    feel like a lot. Start by exploring majors, housing, and opportunities for scholarships.
                 </p>
             </div>
 
             <div class="additional-resources">
-
                 <article class="resource-card">
-                    <h3>Academic Programs</h3>
-                    <p>
-                        Explore majors, degrees, and educational opportunities.
-                    </p>
-                    <a href="[OFFICIAL PROGRAMS URL]">Explore programs</a>
+                    <img src="images/advising.jpg" alt="Faculty member helping student with their grades.">
+                    <div class="info">
+                        <h3>Academic Programs</h3>
+                        <p>
+                            Explore majors, degrees, and educational opportunities.
+                        </p>
+                        <a href="https://www.byui.edu/student-guide/major-and-career-guide">Explore
+                            programs</a>
+                    </div>
                 </article>
 
                 <article class="resource-card">
-                    <h3>Housing and Living</h3>
-                    <p>
-                        Learn about student housing and living in Rexburg.
-                    </p>
-                    <a href="[OFFICIAL HOUSING URL]">Explore housing</a>
+                    <img src="images/student-living.jpg"
+                        alt="Group of roommates eating pizza together in the living room.">
+                    <div class="info">
+                        <h3>Housing and Living</h3>
+                        <p>
+                            Learn about student housing and living in Rexburg.
+                        </p>
+                        <a href="https://www.byui.edu/housing/">Explore housing</a>
+                    </div>
                 </article>
 
                 <article class="resource-card">
-                    <h3>Tuition and Scholarships</h3>
-                    <p>
-                        Understand educational costs and financial resources.
-                    </p>
-                    <a href="[OFFICIAL FINANCIAL AID URL]">Explore financial resources</a>
+                    <img src="images/fafsa-help.jpg" alt="Staff helping a student go over their FAFSA information.">
+                    <div class="info">
+                        <h3>Tuition and Scholarships</h3>
+                        <p>
+                            Understand educational costs and financial resources.
+                        </p>
+                        <a href="https://www.byui.edu/financial-aid/">Explore financial resources</a>
+                    </div>
                 </article>
 
                 <article class="resource-card">
-                    <h3>Parent Resources</h3>
-                    <p>
-                        Find information to help support your student's transition.
-                    </p>
-                    <a href="[OFFICIAL PARENT RESOURCES URL]">Learn more</a>
+                    <img src="images/smiling-students.jpg" alt="Smiling students standing outside.">
+                    <div class="info">
+                        <h3>Parent Resources</h3>
+                        <p>
+                            Find information to help support your student's transition.
+                        </p>
+                        <a href="https://www.byui.edu/student-records/parent">Learn more</a>
+                    </div>
                 </article>
 
             </div>
-
+        </section>
+        <section class="closing">
+            <h2>Can't Wait To See You There!</h2>
+            <img class="clip-path-img" src="images/byui-students.jpg"
+                alt="Student wearing a BYU-Idaho sweatshirt smiling.">
         </section>
 
     </main>
@@ -532,11 +520,7 @@
 
     <!-- FOOTER -->
     <footer class="site-footer">
-
-        <p>Unofficial BYU-Idaho Student Project | WDD 331R</p>
-
-        <a href="#home">Back to Top ↑</a>
-
+        <p>Unofficial BYU-Idaho Student Project | WDD 331R | Thanking You For Viewing My Project!</p>
     </footer>
 
 </body>

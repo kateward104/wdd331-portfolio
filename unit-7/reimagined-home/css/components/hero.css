@@ -1,6 +1,7 @@
 .hero {
     position: relative;
     display: grid;
+    margin: 0;
 }
 
 .hero-video,

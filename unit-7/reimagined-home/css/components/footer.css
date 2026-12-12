@@ -1,0 +1,14 @@
+footer {
+    background: var(--color-accent);
+    padding: var(--spacing-md);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    p {
+        font-size: var(--font-size-sm);
+        color: var(--color-bg);
+        margin: 0;
+    }
+}

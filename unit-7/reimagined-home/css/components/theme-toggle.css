@@ -60,6 +60,7 @@ details.theme-menu {
         padding: 0;
         font-size: var(--icon-size-sm);
         line-height: 1;
+
         color: var(--header-text);
         background-color: var(--theme-toggle-bg);
         border: 1px solid var(--theme-toggle-border);
