@@ -1,21 +1,3 @@
-.site-header {
-    width: 100%;
-}
-
-/* Disclaimer banner */
-.site-notice {
-    width: 100%;
-    text-align: center;
-}
-
-/* Header content stays constrained */
-.header-content {
-    width: min(var(--content-wide-max),
-            calc(100% - 2 * var(--page-gutter)));
-    margin-inline: auto;
-}
-
-
 .pillar-grid,
 .pathway-grid {
     display: flex;

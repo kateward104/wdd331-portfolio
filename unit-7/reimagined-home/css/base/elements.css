@@ -1,21 +1,13 @@
+html {
+    scroll-behavior: smooth;
+}
+
+
 body {
     font-family: var(--font-family-body);
     color: var(--color-text);
     background-color: var(--color-bg);
     line-height: 1.4;
-}
-
-header {
-    text-align: center;
-    align-content: center;
-}
-
-main {
-    width: 100%;
-
-    section {
-        margin-block: calc(var(--spacing-xl) * 3);
-    }
 }
 
 h1 {
@@ -29,7 +21,7 @@ h2,
 h3 {
     color: var(--color-text-headers);
     font-family: var(--font-family-heading);
-    /*font-weight: 700; */
+    padding-block-start: var(--spacing-sm);
     font-size: var(--font-size-heading-lg);
 }
 
@@ -39,21 +31,20 @@ h5,
 h6 {
     color: var(--color-text-headers);
     font-family: var(--font-family-heading);
-    /*font-weight: 500;*/
+    font-weight: 500;
     font-size: var(--font-size-heading-sm);
-    /*padding-block: clamp(var(--spacing-xs), 2vw, var(--spacing-sm));*/
 }
 
 p,
 li {
     color: var(--color-text);
     font-family: var(--font-family-body);
-    /*padding-block: clamp(var(--spacing-xs), 2vw, var(--spacing-sm));*/
     font-size: var(--font-size-body);
+    max-width: 80ch;
 }
 
 section {
-    margin-block: clamp(var(--spacing-lg), 2vw, var(--spacing-xl));
+    margin-block: clamp(var(--spacing-lg), 2vw, calc(var(--spacing-xl) * 3));
 }
 
 a:not(nav a) {
@@ -74,8 +65,4 @@ img:not(.site-logo) {
 
 ul {
     list-style-type: none;
-}
-
-.caption {
-    font-size: var(--font-size-caption);
 }

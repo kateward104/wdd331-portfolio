@@ -1,0 +1,47 @@
+@keyframes pulse {
+
+    0%,
+    100% {
+        scale: 1;
+    }
+
+    50% {
+        scale: 1.1;
+    }
+}
+
+.status-badge {
+    display: inline-block;
+    animation: pulse 1.5s ease-in-out infinite alternate;
+}
+
+
+
+@media (prefers-reduced-motion: reduce) {
+    @keyframes opacity {
+        from {
+            opacity: 100%;
+        }
+
+        to {
+            opacity: 50%;
+        }
+    }
+
+    .status-badge {
+        animation: opacity 1s ease-in-out infinite alternate;
+    }
+}
+
+.status {
+    margin-block: var(--spacing-lg);
+}
+
+.status-badge {
+    border-radius: var(--border-radius);
+    padding: var(--spacing-sm);
+    color: var(--color-accent);
+    background-color: var(--color-bg);
+    padding-inline: var(--spacing-md);
+    margin-inline: var(--spacing-md);
+}

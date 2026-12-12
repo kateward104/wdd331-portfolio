@@ -10,6 +10,14 @@
     color: var(--color-accent);
 }
 
+.icon-arrow {
+    width: 1em;
+    height: 1em;
+    vertical-align: -0.125em;
+    margin-inline: var(--spacing-sm);
+    color: var(--color-bg);
+}
+
 .assignment-link {
     display: flex;
     flex-direction: row;
