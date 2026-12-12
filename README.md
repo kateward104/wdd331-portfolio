@@ -22,6 +22,7 @@ every push to main.
 - [Meaningful Motion](unit-6/motion/index.html)
 - [Resume](resume/index.html)
 - [Contact](contact/contact.html)
+- [BYU-Idaho Website Re-Design](unit-7/reimagined-home/index.html)
 
 
 ## Tutorials
