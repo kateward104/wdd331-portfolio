@@ -56,56 +56,73 @@ p {
     padding-block: var(--spacing-sm);
 }
 
-
 @media print {
-
-    /* 1. Hide everything on the page by default */
-    body * {
-        visibility: hidden;
+    @page {
+        size: letter;
+        margin: 0.5in;
     }
 
-    /* 2. Make the target section and all its children visible */
-    .checklists * {
-        visibility: visible;
-
-        h3,
-        svg,
-        a {
-            color: black;
-        }
-    }
-
-    /* 3. Move the target section to the top-left of the printed page */
-    .checklists {
-        position: absolute;
-        left: 0;
-        top: 0;
-        width: 100%;
-        height: 800px;
-    }
-
-    a[href]::after {
-        content: " (" attr(href) ")";
-        font-size: 0.9em;
-        color: #555;
-    }
-
-    a {
-        text-decoration: none;
-    }
-
-    /* Hide the SVG */
-    .icon {
+    /* Remove the header, footer, and SVG sprite */
+    body>svg,
+    .site-header,
+    footer {
         display: none;
     }
 
-    /* Create a square checkbox */
+    /* Remove the main page grid layout */
+    .home {
+        display: block;
+        height: auto;
+        min-height: 0;
+    }
+
+    /* Hide every main section except the checklist */
+    .home>*:not(.checklist) {
+        display: none !important;
+    }
+
+    /* Reset checklist positioning */
+    .checklist {
+        display: block;
+        position: static;
+        width: auto;
+        height: auto;
+    }
+
+    .checklists {
+        position: static;
+        height: auto;
+    }
+
+    /* Keep checklist groups together */
+    .checklist-group {
+        break-inside: avoid;
+    }
+
+    /* Remove unnecessary icons */
+    .checklist .icon {
+        display: none;
+    }
+
+    /* Add printable checkboxes */
     .prep-list li::before {
         content: "";
         display: inline-block;
         width: 20px;
         height: 20px;
-        border: 3px solid black;
+        border: 2px solid black;
         margin: 10px;
+    }
+
+    /* Make links readable */
+    a {
+        color: black;
+        text-decoration: none;
+    }
+
+    a[href]::after {
+        content: " (" attr(href) ")";
+        font-size: 0.8em;
+        color: #555;
     }
 }
